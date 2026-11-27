@@ -19,7 +19,7 @@ const gifts={
  ['🍽️','Wunschessen in den Stadtwiesen 15','Ein Wunschessen in den Stadtwiesen 15. Du entscheidest, was auf den Tisch kommt!'],
  ['⛽','Tankgutschein','30 Euro für deine nächste Tankfüllung. Gute Fahrt!'],
  ['🥣','5 Müsliriegel à la Rolfy','Fünf hausgemachte Müsliriegel à la Rolfy – natürlich mit deiner Wunschmischung!'],
- ['🏆','DER ABSOLUTE TOP-PREIS!','Trommelwirbel! Du darfst Conny EINE GANZE NACHT mitnehmen! Ja, richtig gelesen. Ein sensationeller Hauptgewinn – zumindest behauptet das die Preisjury. 😂 Reklamationen ausgeschlossen!'],
+ ['🧦','DER SPIESSER PREIS','Eine Runde Socken nur für dich! Abzuholen bei den Eltern in den Stadtwiesen... (Pass auf auf deine Socken :-)'],
  ['🎄','Dein Weihnachtswitz','Was macht ein Keks unter einem Weihnachtsbaum? Krümel!'],
  ['🍦','Eiszeit mit MEDICON-Talern','Ab Frühjahr: zwei Kugeln Eis in der Eisboutique mit MEDICON-Talern – und 15 Taler auf die Hand zur freien Verfügung!'],
  ['🍪','Echter Elisenlebkuchen','Ein echter Elisenlebkuchen wartet auf dich – abzuholen in den Stadtwiesen!']
@@ -29,7 +29,7 @@ const gifts={
  ['🍽️','Wunschessen in den Stadtwiesen 15','Dein Wunschessen in den Stadtwiesen 15: Du wünschst, wir kümmern uns darum!'],
  ['⛽','Tankgutschein','30 Euro Tankgutschein für unterwegs – viel Freude damit!'],
  ['🥣','5 Müsliriegel à la Rolfy','Fünf Müsliriegel aus Rolfys Manufaktur, frisch und mit deiner Wunschmischung!'],
- ['🏆','DER ABSOLUTE TOP-PREIS!','Herzlichen Glückwunsch! Du darfst Conny EINE GANZE NACHT mitnehmen! Die Jury nennt es den Hauptgewinn. Ob du das genauso siehst? 😂 Umtausch ausgeschlossen!'],
+ ['🧦','DER SPIESSER PREIS','Eine Runde Socken nur für dich! Abzuholen bei den Eltern in den Stadtwiesen... (Pass auf auf deine Socken :-)'],
  ['🎄','Dein Weihnachtswitz','Was sagt ein Schneemann zum anderen? Riechst du auch Karotten?'],
  ['🍦','Eiszeit mit MEDICON-Talern','Ab Frühjahr: zwei Kugeln Eis in der Eisboutique mit MEDICON-Talern – plus 15 Taler auf die Hand zur freien Verfügung!'],
  ['🍪','Echter Elisenlebkuchen','Ein echter Elisenlebkuchen für dich – bitte in den Stadtwiesen abholen!']
@@ -39,7 +39,7 @@ const gifts={
  ['🍽️','Wunschessen in den Stadtwiesen 15','Ein Wunschessen in den Stadtwiesen 15 – du sagst, was du gerne essen möchtest!'],
  ['⛽','Tankgutschein','30 Euro Tankgutschein. Für den nächsten Ausflug oder die Fahrt zu deinen Freunden!'],
  ['🥣','5 Müsliriegel à la Rolfy','Fünf Müsliriegel à la Rolfy, handgemacht mit deiner Wunschmischung!'],
- ['🏆','DER ABSOLUTE TOP-PREIS!','Unglaublich, aber wahr: Du darfst Conny EINE GANZE NACHT mitnehmen! Ein Preis, um den dich alle beneiden werden … oder auch nicht. 😂 Viel Glück mit deinem Gewinn!'],
+ ['🧦','DER SPIESSER PREIS','Eine Runde Socken nur für dich! Abzuholen bei den Eltern in den Stadtwiesen... (Pass auf auf deine Socken :-)'],
  ['🎄','Dein Weihnachtswitz','Warum spielt der Weihnachtsmann so schlecht Fußball? Weil er immer nur Geschenke verteilt!'],
  ['🍦','Eiszeit mit MEDICON-Talern','Ab Frühjahr: zwei Kugeln Eis in der Eisboutique mit MEDICON-Talern und 15 Taler auf die Hand zur freien Verfügung!'],
  ['🍪','Echter Elisenlebkuchen','Ein echter Elisenlebkuchen liegt für dich in den Stadtwiesen bereit. Guten Appetit!']
